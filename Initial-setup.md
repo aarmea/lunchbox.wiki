@@ -25,7 +25,7 @@ This can be done in the Settings app. Make sure that the child is a regular user
 Content-specific examples are described in the "Content examples" section of this Wiki, but in general you'll have to do the following:
 
 1. While in the administrator account, install dependencies (i.e. any Snaps, Flatpaks, `apt` packages, or similar).
-2. In the child account, in a "standard" desktop environment, fully set up the content (i.e. log into Steam and install games, put content ROMs in a known location).
+2. In the child account, in a "standard" desktop environment, fully set up the content (i.e. log into Steam and install games, put content ROMs in a known location, set up virtual machines).
 
 ## 4. Install `shepherd-launcher` itself
 
