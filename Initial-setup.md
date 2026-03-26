@@ -29,7 +29,7 @@ Content-specific examples are described in the "Content examples" section of thi
 
 ## 4. Install `shepherd-launcher` itself
 
-From the administrator account, this can be done via the `./scripts/shepherd` script as described in [INSTALL.md](https://git.armeafamily.com/albert/shepherd-launcher/src/branch/main/docs/INSTALL.md).
+If you're using Ubuntu 25.10 or higher, this can be done on the administrator account via the `./scripts/shepherd` script as described in [INSTALL.md](https://git.armeafamily.com/albert/shepherd-launcher/src/branch/main/docs/INSTALL.md).
 
 Once installed, do the following:
 
