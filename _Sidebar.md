@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Initial setup](Initial_setup)
+
 ### Content examples
 
 [Steam](Steam)
