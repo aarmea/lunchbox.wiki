@@ -1,4 +1,4 @@
-Currently, `shepherd-launcher` only provides a desktop environment and only provides tools for installing itself. You'll have to take care of everything else yourself:
+Currently, `shepherd-launcher` only provides a desktop environment and tools for installing itself. You'll have to take care of everything else yourself:
 
 1. Install desktop Linux.
 2. Set up a child user account.
@@ -18,7 +18,7 @@ If installing from scratch, we recommend the following:
 
 ## 2. Set up a child user account
 
-This can be done in the Settings app. Make sure that the child is a regular user and *not* a superuser to avoid the possibility of them exiting the shell (though if they figure out how to escalate by switching to the TTY and reconfiguring in text mode, you have different problems).
+This can be done in the Settings app. Make sure that the child is a regular user and *not* a superuser to avoid the possibility of them exiting the shell (though if they figure out how to escalate by switching to the TTY and reconfiguring in text mode, you have ~~different problems~~ a budding software engineer on your hands).
 
 ## 3. Install child content
 
@@ -29,7 +29,7 @@ Content-specific examples are described in the "Content examples" section of thi
 
 ## 4. Install `shepherd-launcher` itself
 
-If you're using Ubuntu 25.10 or higher, this can be done on the administrator account via the `./scripts/shepherd` script as described in [INSTALL.md](https://git.armeafamily.com/albert/shepherd-launcher/src/branch/main/docs/INSTALL.md).
+If you're using Ubuntu 25.10 or higher, this can be done from the administrator account via the `./scripts/shepherd` script as described in [INSTALL.md](https://git.armeafamily.com/albert/shepherd-launcher/src/branch/main/docs/INSTALL.md).
 
 Once installed, do the following:
 
