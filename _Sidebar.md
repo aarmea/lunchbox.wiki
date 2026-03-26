@@ -1,9 +1,9 @@
 [Home](Home)
 
-[Initial setup](Initial_setup)
+[Initial setup](Initial-setup)
 
 ### Content examples
 
 [Steam](Steam)
 
-[Windows XP](Windows_XP)
+[Windows XP](Windows-XP)
