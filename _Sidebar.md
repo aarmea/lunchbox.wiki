@@ -4,8 +4,8 @@
 
 ### Content examples
 
-[Flatpak](Flatpak)
-
 [Steam](Steam)
+
+[Minecraft](Minecraft)
 
 [Windows XP](Windows-XP)
