@@ -1,10 +1,10 @@
 Currently, `shepherd-launcher` only provides a desktop environment and tools for installing itself. You'll have to take care of everything else yourself:
 
-1. Install desktop Linux.
-2. Set up a child user account.
-3. Install appropriate content for the child user account from a standard desktop environment.
-4. Install `shepherd-launcher` for the child user account.
-5. Write configuration for your content.
+1. [Install desktop Linux.](#1-install-linux)
+2. [Set up a child user account.](#2-set-up-child-account)
+3. [Install appropriate content for the child user account from a standard desktop environment.](#3-install-child-content)
+4. [Install `shepherd-launcher` for the child user account.](#4-install-shepherd-launcher-itself)
+5. [Write configuration for your content.](#5-write-configuration)
 
 ## 1. Install Linux
 
@@ -16,7 +16,7 @@ If installing from scratch, we recommend the following:
 * The first user account is for an adult administrator, not the unprivileged child. Make sure to set a secure password!
 * If you have an NVIDIA graphics card, install the proprietary drivers during setup.
 
-## 2. Set up a child user account
+## 2. Set up child account
 
 This can be done in the Settings app. Make sure that the child is a regular user and *not* a superuser to avoid the possibility of them exiting the shell (though if they figure out how to escalate by switching to the TTY and reconfiguring in text mode, you have ~~different problems~~ a budding software engineer on your hands).
 
