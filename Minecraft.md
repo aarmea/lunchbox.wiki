@@ -13,11 +13,11 @@ As the child user in a standard desktop environment:
 
 1. Launch Prism Launcher and sign into the child's Microsoft account
 2. Add an instance (including mods if desired)
-3. Add custom servers if desired (even for single player -- [see below](#regarding-servers))
+3. Add custom servers if desired (recommended even for single player -- [see below](#regarding-servers))
 
 ## Configuration
 
-Prism Launcher is configured as a standard `type = "flatpak" entry. As it can be addictive for children and adults alike, my configuration is particularly strict when it comes to time limits and cooldowns:
+Prism Launcher is configured as a standard `type = "flatpak"` entry. As it can be addictive for children and adults alike, my configuration is particularly strict when it comes to time limits and cooldowns:
 
 ```toml
 [[entries]]
