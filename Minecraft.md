@@ -66,7 +66,7 @@ It should be possible to provide arguments to Prism Launcher that make it launch
 
 ## Regarding servers
 
-The "30 seconds! Save NOW!" message above is *critical*. Since Prism Launcher is running as a plain flatpak, the shepherd management service will unceremoniously terminate its cgroup -- it's not too different from immediately removing power. If the user does not manually close their single player world during this message, they risk losing the last few seconds of play at best or chunk corruption at worst.
+The "30 seconds! Save NOW!" message above is *critical*. Since Prism Launcher is running as a plain flatpak, the `shepherdd` management service will unceremoniously terminate its cgroup -- it's not too different from immediately removing power. If the user does not manually close their single player world during this message, they risk losing the last few seconds of play at best or chunk corruption at worst.
 
 Instead, I recommend hosting a server on your local network and having the child connect to that. A persistent server will not corrupt on an abrupt disconnect, and hosting it locally ensures that only members of your household can join.
 
