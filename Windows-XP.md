@@ -81,3 +81,4 @@ command = "~/Games/cluefinders/2-run.sh"
 ## Child-friendly content examples
 
 Reader Rabbit and Cluefinders series -- as The Learning Company is now defunct, their content may instead be found on the [Internet Archive](https://archive.org/search?query=creator%3A%22The+Learning+Company%22).
+Microsoft 3D Pinball (no installation required beyond Windows itself)
