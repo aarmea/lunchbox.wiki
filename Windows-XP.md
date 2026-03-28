@@ -32,26 +32,50 @@ I'd recommend copying the VM once Windows is fully installed for reuse when sett
 
 ### Guest application installation
 
-TODO: installation via ISO, how to make one if needed
+As the VM is mostly isolated from the host, the best way to install content is by providing it as an ISO via the `-cdrom` argument. If your content did not originally come as a CD, you can create an ISO from a directory with `genisofs`.
+
+Once booted, install the content normally and ensure it runs.
 
 ### Guest application hardening
 
-TODO: boot script
+You can take a few steps to make the content as seamless as possible despite running in a VM.
+
+First, configure the content to open full screen. If it is retro enough, you may need to set 640x480 resolution by right clicking its executable and choosing it in the compatibility options.
+
+Then, set it to open automatically on boot and shut down the VM when it exits. This can be done by placing a `my-content.cmd` in Start -> Programs -> Startup:
+
+```cmd
+cd "C:\Program Files\Path To Your Installed Content Here\"
+start /wait content-binary-here.exe
+shutdown /s /t 0
+```
+
+If you need to reconfigure the application after the fact, you open Task Manager with Ctrl+Shift+Esc once the VM boots and kill the cmdlet. While this does mean that the child may also discover this inadvertently, the potential attack surface is very small because nothing else is installed on the VM and it does not have network access.
+
+Finally, on the host, create a script to boot the VM like the following alongside the rest of the VM's files, changing the `-cdrom` argument as appropriate.
 
 ```bash
 #!/usr/bin/env bash
 
-qemu-system-i386 -M q35,usb=on,acpi=on,hpet=off -global q35-pcihost.x-pci-hole64-fix=false -m 4G -cpu host -accel kvm -drive if=virtio,file=winxp.qcow2 -device usb-tablet -device VGA,vgamem_mb=64 -monitor stdio -rtc base=localtime -audio pa,model=ac97 -display gtk,show-menubar=off -cdrom CF-3rdGrade.iso
+qemu-system-i386 -M q35,usb=on,acpi=on,hpet=off -global q35-pcihost.x-pci-hole64-fix=false -m 4G -cpu host -accel kvm -drive if=virtio,file=winxp.qcow2 -device usb-tablet -device VGA,vgamem_mb=64 -monitor stdio -rtc base=localtime -audio pa,model=ac97 -display gtk,show-menubar=off -cdrom content-disc.iso
 ```
 
-TODO: cmdlet, including screenshots
-
-```cmd
-cd "C:\Program Files\DK Multimedia\ClueFinders Years 3 & 4 Adventures"
-start /wait 3rdadv32.exe
-shutdown /s /t 0
-```
+The `-display` option hides all of the QEMU UI while making mouse and keyboard capture work as seamlessly as possible.
 
 ## Configuration
+
+For now, VMs run this way are run as `type = "process"`:
+
+```toml
+[[entries]]
+id = "cluefinders"
+label = "Cluefinders"
+
+[entries.kind]
+type = "process"
+command = "~/Games/cluefinders/2-run.sh"
+
+# all additional entry options are supported here
+```
 
 ## Child-friendly content examples
