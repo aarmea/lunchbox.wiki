@@ -18,7 +18,7 @@ If installing from scratch, we recommend the following:
 
 ## 2. Set up child account
 
-This can be done in the Settings app. Make sure that the child is a regular user and *not* a superuser to avoid the possibility of them exiting the shell (though if they figure out how to escalate by switching to the TTY and reconfiguring in text mode, you have ~~different problems~~ a budding software engineer on your hands).
+This can be done via `adduser` or in the Settings app. Make sure that the child is a regular user and *not* a superuser to avoid the possibility of them exiting the shell (though if they figure out how to escalate by switching to the TTY and reconfiguring in text mode, you have ~~different problems~~ a budding software engineer on your hands).
 
 ## 3. Install child content
 
