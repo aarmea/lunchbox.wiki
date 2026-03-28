@@ -50,7 +50,7 @@ start /wait content-binary-here.exe
 shutdown /s /t 0
 ```
 
-If you need to reconfigure the application after the fact, you open Task Manager with Ctrl+Shift+Esc once the VM boots and kill the cmdlet. While this does mean that the child may also discover this inadvertently, the potential attack surface is very small because nothing else is installed on the VM and it does not have network access.
+If you need to reconfigure the application after the fact, you can open Task Manager with Ctrl+Shift+Esc once the VM boots and kill the cmdlet. While this does mean that the child may also discover this inadvertently, the potential attack surface is very small because nothing else is installed on the VM and it does not have network access.
 
 Finally, on the host, create a script to boot the VM like the following alongside the rest of the VM's files, changing the `-cdrom` argument as appropriate.
 
@@ -79,3 +79,5 @@ command = "~/Games/cluefinders/2-run.sh"
 ```
 
 ## Child-friendly content examples
+
+Reader Rabbit and Cluefinders series -- as The Learning Company is now defunct, their content may instead be found on the [Internet Archive](https://archive.org/search?query=creator%3A%22The+Learning+Company%22).
