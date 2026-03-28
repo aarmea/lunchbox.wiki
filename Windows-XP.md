@@ -57,6 +57,8 @@ Finally, on the host, create a script to boot the VM like the following alongsid
 ```bash
 #!/usr/bin/env bash
 
+cd "$(dirname "$0")"
+
 qemu-system-i386 -M q35,usb=on,acpi=on,hpet=off -global q35-pcihost.x-pci-hole64-fix=false -m 4G -cpu host -accel kvm -drive if=virtio,file=winxp.qcow2 -device usb-tablet -device VGA,vgamem_mb=64 -monitor stdio -rtc base=localtime -audio pa,model=ac97 -display gtk,show-menubar=off -cdrom content-disc.iso
 ```
 
