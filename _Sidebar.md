@@ -2,7 +2,7 @@
 
 [Initial setup](Initial-setup)
 
-### Content examples
+### Content types
 
 [Steam](Steam)
 
