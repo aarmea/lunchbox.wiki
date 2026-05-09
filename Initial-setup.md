@@ -8,7 +8,7 @@ Currently, `shepherd-launcher` only provides a desktop environment and tools for
 
 ## 1. Install Linux
 
-`shepherd-launcher` requires a Linux that supports both Wayland and GTK4 Layer Shell. At this time, we recommend Ubuntu 25.10.
+`shepherd-launcher` requires a Linux that supports both Wayland and GTK4 Layer Shell. At this time, we recommend Ubuntu 26.04.
 
 If installing from scratch, we recommend the following:
 
