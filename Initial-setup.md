@@ -12,7 +12,7 @@ Currently, `shepherd-launcher` only provides a desktop environment and tools for
 
 If installing from scratch, we recommend the following:
 
-* Only enable full-disk encryption if your system supports TPM-based keys to avoid a child having to enter a boot password.
+* If you enable full-disk encryption, either do so using the TPM to unlock or via a [keyfile on a USB stick](https://github.com/aarmea/dracut-usb-luks-keyfile) for ease-of-use.
 * The first user account is for an adult administrator, not the unprivileged child. Make sure to set a secure password!
 * If you have an NVIDIA graphics card, install the proprietary drivers during setup.
 
