@@ -59,10 +59,10 @@ Finally, on the host, create a script to boot the VM like the following alongsid
 
 cd "$(dirname "$0")"
 
-qemu-system-i386 -M q35,usb=on,acpi=on,hpet=off -global q35-pcihost.x-pci-hole64-fix=false -m 4G -cpu host -accel kvm -drive if=virtio,file=winxp.qcow2 -device usb-tablet -device VGA,vgamem_mb=64 -monitor stdio -rtc base=localtime -audio pa,model=ac97 -display gtk,show-menubar=off -cdrom content-disc.iso
+qemu-system-i386 -M q35,usb=on,acpi=on,hpet=off -global q35-pcihost.x-pci-hole64-fix=false -m 4G -cpu host -accel kvm -drive if=virtio,file=winxp.qcow2 -device usb-tablet -device VGA,vgamem_mb=64 -monitor stdio -rtc base=localtime -audio pa,model=ac97 -display gtk,gl=on,show-menubar=off -cdrom content-disc.iso
 ```
 
-The `-display` option hides all of the QEMU UI while making mouse and keyboard capture work as seamlessly as possible.
+The `-display` option hides all of the QEMU UI while making mouse and keyboard capture work as seamlessly as possible. Leave `gl=on` in place even if the activity does not use 3D acceleration -- touchscreen mapping does not work well with it off.
 
 ## Configuration
 
@@ -72,6 +72,7 @@ For now, VMs run this way are run as `type = "process"`:
 [[entries]]
 id = "cluefinders"
 label = "Cluefinders"
+input_compat = "touch_to_mouse"
 
 [entries.kind]
 type = "process"
@@ -82,5 +83,5 @@ command = "~/Games/cluefinders/2-run.sh"
 
 ## Child-friendly content examples
 
-* Reader Rabbit and Cluefinders series -- as The Learning Company is now defunct, their content may instead be found on the [Internet Archive](https://archive.org/search?query=creator%3A%22The+Learning+Company%22).
+* Reader Rabbit and Cluefinders series -- as [The Learning Company has been gutted following a series of acquisitions](https://en.wikipedia.org/wiki/The_Learning_Company#History), their content is now effectively abandonware. It may instead be found on the [Internet Archive](https://archive.org/search?query=creator%3A%22The+Learning+Company%22).
 * Microsoft 3D Pinball (no installation required beyond Windows itself)
