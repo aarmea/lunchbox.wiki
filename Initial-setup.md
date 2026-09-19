@@ -29,7 +29,7 @@ Content-specific examples are described in the "Content examples" section of thi
 
 ## 4. Install `shepherd-launcher` itself
 
-If you're using Ubuntu 25.10 or higher, this can be done from the administrator account via the `./scripts/shepherd` script as described in [INSTALL.md](https://git.armeafamily.com/albert/shepherd-launcher/src/branch/main/docs/INSTALL.md).
+If you're using Ubuntu 25.10 or higher, this can be done from the administrator account via the `./scripts/shepherd` script as described in [INSTALL.md](https://github.com/aarmea/lunchbox/blob/main/docs/INSTALL.md).
 
 Once installed, do the following:
 
@@ -42,4 +42,4 @@ You may also want to set the child user to automatically sign in and use the har
 
 ## 5. Write configuration
 
-The installation script creates an example configuration in `~/.config/example/shepherd.toml`. The full documentation for the format is described in the [shepherd-config crate](https://git.armeafamily.com/albert/shepherd-launcher/src/branch/main/crates/shepherd-config/README.md), and content-specific examples are described in the "Content examples" section of this Wiki.
+The installation script creates an example configuration in `~/.config/example/shepherd.toml`. The full documentation for the format is described in the [shepherd-config crate](https://github.com/aarmea/lunchbox/blob/main/crates/shepherd-config/README.md), and content-specific examples are described in the "Content examples" section of this Wiki.
